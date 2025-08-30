@@ -87,12 +87,7 @@ export default function CybersecurityBlogPost() {
               performing regular penetration testing to proactively identify and
               mitigate vulnerabilities.
             </p>
-            <p className="text-gray-300 text-lg leading-relaxed">
-              Furthermore, we assist organizations in developing elaborate
-              incident reporting and response procedures, empowering them to
-              effectively manage and recover from security incidents. Don't wait
-              for a breach to act; secure your business today.
-            </p>
+            <p className="text-gray-300 text-lg leading-relaxed">{text}</p>
           </div>
         </motion.div>
 
@@ -120,3 +115,8 @@ export default function CybersecurityBlogPost() {
     </div>
   );
 }
+
+const text = `Furthermore, we assist organizations in developing elaborate
+              incident reporting and response procedures, empowering them to
+              effectively manage and recover from security incidents. Don't wait
+              for a breach to act; secure your business today.`;
