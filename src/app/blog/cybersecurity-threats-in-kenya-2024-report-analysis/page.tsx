@@ -49,7 +49,7 @@ export default function CybersecurityBlogPost() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-xl text-center text-gray-300 mb-8"
         >
-          By AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM Team on August 10, 2025
+          By systems yashan Team on August 10, 2025
         </motion.p>
 
         <motion.div
@@ -80,12 +80,12 @@ export default function CybersecurityBlogPost() {
               outdated operating systems and broken access controls.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
-              At AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM, we offer comprehensive
-              cybersecurity solutions to address these challenges. Our services
-              include implementing stringent access controls, ensuring timely
-              patching of systems, recommending and deploying effective
-              antivirus solutions, and performing regular penetration testing to
-              proactively identify and mitigate vulnerabilities.
+              At systems yashan, we offer comprehensive cybersecurity solutions
+              to address these challenges. Our services include implementing
+              stringent access controls, ensuring timely patching of systems,
+              recommending and deploying effective antivirus solutions, and
+              performing regular penetration testing to proactively identify and
+              mitigate vulnerabilities.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed">
               Furthermore, we assist organizations in developing elaborate

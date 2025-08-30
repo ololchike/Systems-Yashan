@@ -8,7 +8,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <h3 className="text-white text-xl font-bold mb-4">
-              AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM
+              systems yashan
             </h3>
             <p className="text-gray-400">
               Your trusted partner for comprehensive IT Solutions: AI, Cloud,
@@ -99,8 +99,8 @@ const Footer = () => {
               </a>
             </div>
             <p className="text-gray-400 mt-4">
-              &copy; {new Date().getFullYear()}{" "}
-              AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM. All rights reserved.
+              &copy; {new Date().getFullYear()} systems yashan. All rights
+              reserved.
             </p>
           </div>
         </div>

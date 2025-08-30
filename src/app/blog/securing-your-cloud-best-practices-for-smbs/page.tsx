@@ -49,7 +49,7 @@ export default function CloudSecurityBlogPost() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-xl text-center text-gray-300 mb-8"
         >
-          By AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM Team on August 15, 2025
+          By systems yashan Team on August 15, 2025
         </motion.p>
 
         <motion.div
@@ -80,11 +80,11 @@ export default function CloudSecurityBlogPost() {
               responsibility model between you and your cloud provider.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
-              At AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM, we specialize in
-              helping SMBs navigate the complexities of cloud security. Our
-              services range from cloud migration with security in mind to
-              ongoing infrastructure management and compliance adherence,
-              ensuring your cloud environment is fortified against threats.
+              At systems yashan, we specialize in helping SMBs navigate the
+              complexities of cloud security. Our services range from cloud
+              migration with security in mind to ongoing infrastructure
+              management and compliance adherence, ensuring your cloud
+              environment is fortified against threats.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed">
               Don&apos;t let security concerns hold you back from leveraging the

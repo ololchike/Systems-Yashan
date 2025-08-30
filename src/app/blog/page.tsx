@@ -9,7 +9,7 @@ const blogPosts = [
     id: 1,
     title: "The Future of AI in Small Business",
     date: "August 20, 2025",
-    author: "AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM Team",
+    author: "systems yashan Team",
     image: "/blog-ai.jpg",
     excerpt:
       "Explore how artificial intelligence is revolutionizing small business operations, from automation to data analytics.",
@@ -19,7 +19,7 @@ const blogPosts = [
     id: 2,
     title: "Securing Your Cloud: Best Practices for SMBs",
     date: "August 15, 2025",
-    author: "AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM Team",
+    author: "systems yashan Team",
     image: "/blog-cloud.jpg",
     excerpt:
       "A comprehensive guide to implementing robust security measures for your cloud infrastructure.",
@@ -29,7 +29,7 @@ const blogPosts = [
     id: 3,
     title: "Cybersecurity Threats in Kenya: A 2024 Report Analysis",
     date: "August 10, 2025",
-    author: "AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM Team",
+    author: "systems yashan Team",
     image: "/blog-cybersecurity.jpg",
     excerpt:
       "An in-depth look at the latest cybersecurity threats affecting businesses in Kenya and how to protect yourself.",

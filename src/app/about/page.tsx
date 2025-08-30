@@ -73,12 +73,12 @@ export default function AboutUsPage() {
           >
             <p className="text-lg text-gray-300 leading-relaxed">
               Founded with a vision to bridge the technology gap for small and
-              medium-sized businesses, AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM
-              has grown into a leading IT solutions provider. Our mission is to
-              deliver innovative, reliable, and secure IT services that drive
-              efficiency, foster growth, and provide a competitive edge to our
-              clients. We believe that every business, regardless of its size,
-              deserves access to world-class technology and expert support.
+              medium-sized businesses, systems yashan has grown into a leading
+              IT solutions provider. Our mission is to deliver innovative,
+              reliable, and secure IT services that drive efficiency, foster
+              growth, and provide a competitive edge to our clients. We believe
+              that every business, regardless of its size, deserves access to
+              world-class technology and expert support.
             </p>
           </motion.div>
         </section>

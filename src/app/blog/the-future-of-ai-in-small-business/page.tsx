@@ -49,7 +49,7 @@ export default function AIBlogPost() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-xl text-center text-gray-300 mb-8"
         >
-          By AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM Team on August 20, 2025
+          By systems yashan Team on August 20, 2025
         </motion.p>
 
         <motion.div
@@ -81,11 +81,11 @@ export default function AIBlogPost() {
               you forecast sales trends and manage inventory more efficiently.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
-              At AIzaSyAoKkJRZidtFSyIvVWzOe-rxbHJSD8LBxM, we specialize in
-              helping SMBs integrate AI/ML solutions tailored to their specific
-              needs. Whether it&apos;s custom AI model development or machine
-              learning integration, we ensure that these advanced technologies
-              translate into tangible business value.
+              At systems yashan, we specialize in helping SMBs integrate AI/ML
+              solutions tailored to their specific needs. Whether it&apos;s
+              custom AI model development or machine learning integration, we
+              ensure that these advanced technologies translate into tangible
+              business value.
             </p>
             <p className="text-gray-300 text-lg leading-relaxed">
               The future of small business is intelligent, and AI is at its
