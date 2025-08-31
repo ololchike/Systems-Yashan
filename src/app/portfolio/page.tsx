@@ -95,7 +95,7 @@ export default function PortfolioPage() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <span className="text-blue-400 text-sm font-semibold uppercase">
+                <span className="text-primary text-sm font-semibold uppercase">
                   {project.category}
                 </span>
                 <h3 className="text-2xl font-bold mt-2 mb-4">
@@ -104,7 +104,7 @@ export default function PortfolioPage() {
                 <p className="text-gray-300 mb-4">{project.description}</p>
                 <Link
                   href={`/portfolio/${project.id}`}
-                  className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full text-lg transition-colors duration-300"
+                  className="bg-primary hover:bg-primary-dark text-white font-bold py-2 px-6 rounded-full text-lg transition-colors duration-300"
                 >
                   View Case Study
                 </Link>

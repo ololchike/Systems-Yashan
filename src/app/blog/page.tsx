@@ -84,7 +84,7 @@ export default function BlogPage() {
                 <p className="text-gray-300 mb-4">{post.excerpt}</p>
                 <Link
                   href={post.link}
-                  className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full text-lg transition-colors duration-300"
+                  className="bg-primary hover:bg-primary-dark text-white font-bold py-2 px-6 rounded-full text-lg transition-colors duration-300"
                 >
                   Read More
                 </Link>

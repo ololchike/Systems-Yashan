@@ -25,18 +25,18 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ type: "spring", stiffness: 120, damping: 20 }}
-      className="bg-gray-800 p-4 shadow-md"
+      className="bg-primary p-4 shadow-lg"
     >
       <div className="container mx-auto flex justify-between items-center">
         <Link href="/" className="text-white text-2xl font-bold">
-          systems yashan
+          Systems Yashan
         </Link>
         <div className="hidden md:flex space-x-6">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="text-gray-300 hover:text-white transition-colors duration-300"
+              className="text-white hover:text-gray-200 transition-colors duration-300"
             >
               {link.name}
             </Link>
@@ -79,13 +79,13 @@ const Navbar = () => {
           animate={{ opacity: 1, height: "auto" }}
           exit={{ opacity: 0, height: 0 }}
           transition={{ duration: 0.3 }}
-          className="md:hidden bg-gray-700 mt-2"
+          className="md:hidden bg-primary-dark mt-2 shadow-inner"
         >
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="block px-4 py-2 text-gray-300 hover:bg-gray-600 hover:text-white transition-colors duration-300"
+              className="block px-4 py-2 text-white hover:bg-primary-light transition-colors duration-300"
               onClick={toggleMenu}
             >
               {link.name}

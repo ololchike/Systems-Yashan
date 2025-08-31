@@ -39,7 +39,7 @@ export default function ITConsultancy() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaChalkboardTeacher className="text-blue-500 text-4xl mb-4" />
+            <FaChalkboardTeacher className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Expert Guidance</h2>
             <p className="text-gray-300">
               Our seasoned IT consultants provide expert guidance on a wide
@@ -54,7 +54,7 @@ export default function ITConsultancy() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaChartLine className="text-blue-500 text-4xl mb-4" />
+            <FaChartLine className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Strategic IT Planning</h2>
             <p className="text-gray-300">
               We assist in developing and implementing strategic IT plans that
@@ -69,7 +69,7 @@ export default function ITConsultancy() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="bg-blue-700 p-8 rounded-lg shadow-lg text-center"
+          className="bg-primary p-8 rounded-lg shadow-lg text-center"
         >
           <h2 className="text-3xl font-bold mb-4">
             Unlock Your Business&apos;s Full Potential
@@ -79,7 +79,7 @@ export default function ITConsultancy() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Schedule a Consultation
           </Link>

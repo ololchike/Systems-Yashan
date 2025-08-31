@@ -34,7 +34,7 @@ export default function ITInfrastructureManagement() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaServer className="text-blue-500 text-4xl mb-4" />
+            <FaServer className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">
               Hardware & Software Management
             </h2>
@@ -52,7 +52,7 @@ export default function ITInfrastructureManagement() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaNetworkWired className="text-blue-500 text-4xl mb-4" />
+            <FaNetworkWired className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">
               Network & Connectivity Solutions
             </h2>
@@ -70,7 +70,7 @@ export default function ITInfrastructureManagement() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="bg-blue-700 p-8 rounded-lg shadow-lg text-center"
+          className="bg-primary p-8 rounded-lg shadow-lg text-center"
         >
           <h2 className="text-3xl font-bold mb-4">
             Ready to Optimize Your IT Infrastructure?
@@ -81,7 +81,7 @@ export default function ITInfrastructureManagement() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Get a Free Consultation
           </Link>

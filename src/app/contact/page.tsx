@@ -36,17 +36,18 @@ export default function ContactUsPage() {
           >
             <h2 className="text-3xl font-bold mb-6">Get in Touch</h2>
             <div className="flex items-center mb-4">
-              <FaPhone className="text-blue-500 text-2xl mr-4" />
-              <p className="text-lg">+1 (555) 123-4567</p>
+              <FaPhone className="text-primary text-2xl mr-4" />
+              <p className="text-lg">+254 11 0684383</p>
             </div>
             <div className="flex items-center mb-4">
-              <FaEnvelope className="text-blue-500 text-2xl mr-4" />
-              <p className="text-lg">info@aizasy.com</p>
+              <FaEnvelope className="text-primary text-2xl mr-4" />
+              <p className="text-lg">info@systems-yashan.com</p>
             </div>
             <div className="flex items-center mb-4">
-              <FaMapMarkerAlt className="text-blue-500 text-2xl mr-4" />
+              <FaMapMarkerAlt className="text-primary text-2xl mr-4" />
               <p className="text-lg">
-                123 IT Solutions Ave, Tech City, TC 12345
+                (Physical Address if available, otherwise remove or use a
+                general location)
               </p>
             </div>
           </motion.div>
@@ -72,7 +73,7 @@ export default function ContactUsPage() {
                   type="text"
                   id="name"
                   name="name"
-                  className="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:outline-none focus:border-primary"
                   placeholder="Your Name"
                 />
               </div>
@@ -87,7 +88,7 @@ export default function ContactUsPage() {
                   type="email"
                   id="email"
                   name="email"
-                  className="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:outline-none focus:border-primary"
                   placeholder="Your Email"
                 />
               </div>
@@ -102,13 +103,13 @@ export default function ContactUsPage() {
                   id="message"
                   name="message"
                   rows={5}
-                  className="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:outline-none focus:border-primary"
                   placeholder="Your Message"
                 ></textarea>
               </div>
               <button
                 type="submit"
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+                className="w-full bg-primary hover:bg-primary-dark text-white font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
               >
                 Send Message
               </button>

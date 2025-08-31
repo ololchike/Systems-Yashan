@@ -102,7 +102,7 @@ export default function AboutUsPage() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="bg-gray-800 p-8 rounded-lg shadow-lg text-center"
             >
-              <FaLightbulb className="text-blue-500 text-5xl mb-4 mx-auto" />
+              <FaLightbulb className="text-primary text-5xl mb-4 mx-auto" />
               <h3 className="text-2xl font-bold mb-2">Innovation</h3>
               <p className="text-gray-300">
                 Continuously seeking new and better ways to solve challenges and
@@ -116,7 +116,7 @@ export default function AboutUsPage() {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="bg-gray-800 p-8 rounded-lg shadow-lg text-center"
             >
-              <FaHandshake className="text-blue-500 text-5xl mb-4 mx-auto" />
+              <FaHandshake className="text-primary text-5xl mb-4 mx-auto" />
               <h3 className="text-2xl font-bold mb-2">Integrity</h3>
               <p className="text-gray-300">
                 Operating with honesty, transparency, and the highest ethical
@@ -130,7 +130,7 @@ export default function AboutUsPage() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="bg-gray-800 p-8 rounded-lg shadow-lg text-center"
             >
-              <FaUsers className="text-blue-500 text-5xl mb-4 mx-auto" />
+              <FaUsers className="text-primary text-5xl mb-4 mx-auto" />
               <h3 className="text-2xl font-bold mb-2">Client Focus</h3>
               <p className="text-gray-300">
                 Putting our clients&apos; needs first and building lasting
@@ -166,7 +166,7 @@ export default function AboutUsPage() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.4, delay: index * 0.05 }}
-                  className="bg-blue-600 text-white px-4 py-2 rounded-full text-lg font-semibold"
+                  className="bg-primary text-white px-4 py-2 rounded-full text-lg font-semibold"
                 >
                   {area}
                 </motion.span>

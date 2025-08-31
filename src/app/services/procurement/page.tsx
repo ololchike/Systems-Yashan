@@ -38,7 +38,7 @@ export default function Procurement() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaDollarSign className="text-blue-500 text-4xl mb-4" />
+            <FaDollarSign className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Cost-Effective Sourcing</h2>
             <p className="text-gray-300">
               Leverage our extensive network and expertise to source
@@ -53,7 +53,7 @@ export default function Procurement() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaCheckCircle className="text-blue-500 text-4xl mb-4" />
+            <FaCheckCircle className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">
               Quality Assurance & Delivery
             </h2>
@@ -70,7 +70,7 @@ export default function Procurement() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="bg-blue-700 p-8 rounded-lg shadow-lg text-center"
+          className="bg-primary p-8 rounded-lg shadow-lg text-center"
         >
           <h2 className="text-3xl font-bold mb-4">
             Smart IT Procurement for Your Business
@@ -80,7 +80,7 @@ export default function Procurement() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Request a Procurement Quote
           </Link>

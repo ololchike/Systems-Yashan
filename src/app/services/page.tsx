@@ -94,14 +94,14 @@ export default function ServicesPage() {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="bg-gray-800 p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center"
             >
-              <service.icon className="text-blue-500 text-5xl mb-6" />
+              <service.icon className="text-primary text-5xl mb-6" />
               <h2 className="text-3xl font-bold mb-4">{service.name}</h2>
               <p className="text-gray-300 mb-6 flex-grow">
                 {service.description}
               </p>
               <Link
                 href={service.link}
-                className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full text-lg transition-colors duration-300"
+                className="bg-primary hover:bg-primary-dark text-white font-bold py-2 px-6 rounded-full text-lg transition-colors duration-300"
               >
                 Learn More
               </Link>

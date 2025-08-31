@@ -13,7 +13,7 @@ export default function CybersecurityBlogPost() {
       <div className="container mx-auto px-4">
         <motion.button
           onClick={() => router.back()}
-          className="mb-8 text-blue-400 hover:text-blue-300 flex items-center"
+          className="mb-8 text-primary hover:text-primary-light flex items-center"
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
@@ -96,7 +96,7 @@ export default function CybersecurityBlogPost() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="bg-blue-700 p-8 rounded-lg shadow-lg text-center"
+          className="bg-primary p-8 rounded-lg shadow-lg text-center"
         >
           <h2 className="text-3xl font-bold mb-4">
             Protect Your Business from Cyber Threats
@@ -106,7 +106,7 @@ export default function CybersecurityBlogPost() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Request a Security Audit
           </Link>

@@ -3,12 +3,12 @@ import { FaFacebook, FaTwitter, FaLinkedin, FaInstagram } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-800 text-gray-300 py-8 mt-12">
+    <footer className="bg-gray-900 text-gray-300 py-8 mt-12">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-white text-xl font-bold mb-4">
-              systems yashan
+            <h3 className="text-primary text-xl font-bold mb-4">
+              Systems Yashan
             </h3>
             <p className="text-gray-400">
               Your trusted partner for comprehensive IT Solutions: AI, Cloud,
@@ -21,7 +21,7 @@ const Footer = () => {
               <li className="mb-2">
                 <Link
                   href="/"
-                  className="hover:text-white transition-colors duration-300"
+                  className="hover:text-primary transition-colors duration-300"
                 >
                   Home
                 </Link>
@@ -29,7 +29,7 @@ const Footer = () => {
               <li className="mb-2">
                 <Link
                   href="/services"
-                  className="hover:text-white transition-colors duration-300"
+                  className="hover:text-primary transition-colors duration-300"
                 >
                   Services
                 </Link>
@@ -37,7 +37,7 @@ const Footer = () => {
               <li className="mb-2">
                 <Link
                   href="/about"
-                  className="hover:text-white transition-colors duration-300"
+                  className="hover:text-primary transition-colors duration-300"
                 >
                   About Us
                 </Link>
@@ -45,7 +45,7 @@ const Footer = () => {
               <li className="mb-2">
                 <Link
                   href="/portfolio"
-                  className="hover:text-white transition-colors duration-300"
+                  className="hover:text-primary transition-colors duration-300"
                 >
                   Portfolio
                 </Link>
@@ -53,7 +53,7 @@ const Footer = () => {
               <li className="mb-2">
                 <Link
                   href="/blog"
-                  className="hover:text-white transition-colors duration-300"
+                  className="hover:text-primary transition-colors duration-300"
                 >
                   Blog
                 </Link>
@@ -61,7 +61,7 @@ const Footer = () => {
               <li className="mb-2">
                 <Link
                   href="/contact"
-                  className="hover:text-white transition-colors duration-300"
+                  className="hover:text-primary transition-colors duration-300"
                 >
                   Contact Us
                 </Link>
@@ -74,32 +74,23 @@ const Footer = () => {
             </h3>
             <div className="flex space-x-4">
               <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors duration-300"
+                href="https://www.facebook.com/SystemsYashan"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-primary transition-colors duration-300"
               >
                 <FaFacebook size={24} />
               </a>
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors duration-300"
-              >
-                <FaTwitter size={24} />
-              </a>
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors duration-300"
-              >
-                <FaLinkedin size={24} />
-              </a>
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors duration-300"
-              >
-                <FaInstagram size={24} />
-              </a>
+              {/* Add other social media links if available */}
             </div>
             <p className="text-gray-400 mt-4">
-              &copy; {new Date().getFullYear()} systems yashan. All rights
+              Drop us an email: info@systems-yashan.com (example email)
+            </p>
+            <p className="text-gray-400">
+              We are just a call away: +254 11 0684383
+            </p>
+            <p className="text-gray-400 mt-4">
+              &copy; {new Date().getFullYear()} Systems Yashan. All rights
               reserved.
             </p>
           </div>

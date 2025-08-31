@@ -39,7 +39,7 @@ export default function ITProjectManagement() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaCalendarCheck className="text-blue-500 text-4xl mb-4" />
+            <FaCalendarCheck className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Strategic Planning</h2>
             <p className="text-gray-300">
               We provide end-to-end IT project planning, from initial concept
@@ -54,7 +54,7 @@ export default function ITProjectManagement() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaTasks className="text-blue-500 text-4xl mb-4" />
+            <FaTasks className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Efficient Execution</h2>
             <p className="text-gray-300">
               Our project management expertise ensures efficient execution,
@@ -70,7 +70,7 @@ export default function ITProjectManagement() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="bg-blue-700 p-8 rounded-lg shadow-lg text-center"
+          className="bg-primary p-8 rounded-lg shadow-lg text-center"
         >
           <h2 className="text-3xl font-bold mb-4">
             Achieve Your IT Project Goals
@@ -80,7 +80,7 @@ export default function ITProjectManagement() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Discuss Your Project
           </Link>

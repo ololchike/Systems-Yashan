@@ -34,7 +34,7 @@ export default function NetworkManagementSupport() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaCogs className="text-blue-500 text-4xl mb-4" />
+            <FaCogs className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">
               Configuration & Troubleshooting
             </h2>
@@ -52,7 +52,7 @@ export default function NetworkManagementSupport() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaArrowUp className="text-blue-500 text-4xl mb-4" />
+            <FaArrowUp className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Upgrades & Maintenance</h2>
             <p className="text-gray-300">
               Stay ahead with our network upgrade services, including switches
@@ -68,7 +68,7 @@ export default function NetworkManagementSupport() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="bg-blue-700 p-8 rounded-lg shadow-lg text-center"
+          className="bg-primary p-8 rounded-lg shadow-lg text-center"
         >
           <h2 className="text-3xl font-bold mb-4">
             Ensure Seamless Network Operations
@@ -78,7 +78,7 @@ export default function NetworkManagementSupport() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Get a Network Support Quote
           </Link>

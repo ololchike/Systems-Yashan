@@ -34,7 +34,7 @@ export default function EWasteManagement() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaLeaf className="text-blue-500 text-4xl mb-4" />
+            <FaLeaf className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">Eco-Friendly Disposal</h2>
             <p className="text-gray-300">
               We adhere to the highest environmental standards for the disposal
@@ -49,7 +49,7 @@ export default function EWasteManagement() {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-gray-800 p-8 rounded-lg shadow-lg"
           >
-            <FaTruck className="text-blue-500 text-4xl mb-4" />
+            <FaTruck className="text-primary text-4xl mb-4" />
             <h2 className="text-3xl font-bold mb-4">
               Convenient & Compliant Service
             </h2>
@@ -76,7 +76,7 @@ export default function EWasteManagement() {
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-700 hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
+            className="bg-white text-primary hover:bg-gray-200 font-bold py-3 px-8 rounded-full text-lg transition-colors duration-300"
           >
             Request E-waste Services
           </Link>
